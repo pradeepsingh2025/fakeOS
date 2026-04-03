@@ -1,5 +1,5 @@
 {
-  "name": "toyos",
+  "name": "fakeos",
   "version": "1.0.0",
   "description": "A TypeScript OS simulator to learn OS concepts",
   "main": "dist/index.js",

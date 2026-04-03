@@ -1,4 +1,4 @@
-# ToyOS 🖥️
+# FakeOS 🖥️
 
 > Learn OS concepts by building them — in TypeScript.
 

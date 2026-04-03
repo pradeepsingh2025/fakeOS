@@ -1,4 +1,4 @@
-// src/index.ts — ToyOS Interactive CLI
+// src/index.ts — FakeOS Interactive CLI
 // The main menu that ties all modules together
 
 import * as readline from 'readline';
@@ -70,7 +70,7 @@ const MODULES: Module[] = [
 
 function printMenu(): void {
   console.clear();
-  const title = 'ToyOS — Learn OS concepts by building them';
+  const title = 'FakeOS — Learn OS concepts by building them';
   const width = 58;
   const line  = '═'.repeat(width);
   console.log(`\n${c.cyan}${c.bold}╔${line}╗${c.reset}`);

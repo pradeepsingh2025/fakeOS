@@ -42,7 +42,7 @@ const builtins: Record<string, (args: string[], history?: HistoryEntry[]) => voi
     });
   },
   help: () => {
-    section('ToyOS Shell — concepts at play');
+    section('FakeOS Shell — concepts at play');
     const items = [
       ['fork()', 'Every external command forks a child process'],
       ['exec()',  'Child replaces itself with the new program'],
@@ -75,7 +75,7 @@ export async function runShell(): Promise<void> {
   // Show prompt
   const prompt = () => {
     const cwd = process.cwd().replace(os.homedir(), '~');
-    rl.setPrompt(`${c.green}${c.bold}toyos${c.reset}:${c.cyan}${cwd}${c.reset}$ `);
+    rl.setPrompt(`${c.green}${c.bold}fakeos${c.reset}:${c.cyan}${cwd}${c.reset}$ `);
     rl.prompt();
   };
 
